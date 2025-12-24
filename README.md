@@ -1,4 +1,4 @@
-# 🎄 Grand Luxury Interactive 3D Christmas Tree
+# 🎄 复现Grand Luxury Interactive 3D Christmas Tree
 
 > 一个基于 **React**, **Three.js (R3F)** 和 **AI 手势识别** 的高保真 3D 圣诞树 Web 应用。
 
@@ -23,10 +23,9 @@
 * **后期处理**: @react-three/postprocessing
 * **AI 视觉**: MediaPipe Tasks Vision (Google)
 
-## 🚀 快速开始
 
 ### 1. 环境准备
-确保你的电脑已安装 [Node.js](https://nodejs.org/) (建议 v18 或更高版本)。
+安装 [Node.js](https://nodejs.org/) (建议 v18 或更高版本)。
 
 ### 2. 安装依赖
 在项目根目录下打开终端，运行：```bash npm install
@@ -42,9 +41,9 @@ npm run dev
 
 建议：使用正方形或 4:3 比例的图片，文件大小不宜过大（建议单张 500kb 以内以保证流畅度）
 ### 2. 替换照片
-直接将你自己的照片复制到 public/photos/ 文件夹中，覆盖原有的图片即可。请保持文件名格式不变（1.jpg, 2.jpg 等）。
+直接将自己的照片复制到 public/photos/ 文件夹中，覆盖原有的图片即可。请保持文件名格式不变（1.jpg, 2.jpg 等）。
 ### 3. 修改照片数量 (增加或减少)
-如果你放入了更多照片（例如从默认的 31 张增加到 100 张），需要修改代码以通知程序加载它们。
+如果放入了更多照片（例如从默认的 31 张增加到 100 张），需要修改代码以通知程序加载它们。
 打开文件：src/App.tsx
 找到大约 第 19 行 的代码：// --- 动态生成照片列表 (top.jpg + 1.jpg 到 31.jpg) ---
 const TOTAL_NUMBERED_PHOTOS = 31; // <--- 修改这个数字！
